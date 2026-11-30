@@ -32,7 +32,13 @@ Backend Development and Data Engineering
 
 ---
 
-## 📊 GitHub Analytics
+## 📊 Engineering Metrics & Activity
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/GustavoLProgrammer/GustavoLProgrammer/main/profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="Contribution Terrain" />
+</div>
+
+<br/>
 
 <div align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=GustavoLProgrammer&show_icons=true&theme=tokyonight&hide_border=true" alt="GustavoLProgrammer stats" />
