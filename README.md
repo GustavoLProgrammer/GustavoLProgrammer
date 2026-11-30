@@ -32,17 +32,17 @@ In constant technical evolution, I am open to collaborations, knowledge sharing,
 ## 🛠️ Tech Stack
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=python,postgres,mysql,git,github,linux,docker&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=python,postgres,mysql,git,github,linux&theme=dark" />
 </div>
 
 <br/>
 
 <div align="center">
-  ![PYTHON](https://img.shields.io/badge/PYTHON-3776AB?style=for-the-badge&logo=python&logoColor=white)
-  ![POSTGRESQL](https://img.shields.io/badge/POSTGRESQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-  ![MYSQL](https://img.shields.io/badge/MYSQL-005C84?style=for-the-badge&logo=mysql&logoColor=white)
-  ![GIT](https://img.shields.io/badge/GIT-F05032?style=for-the-badge&logo=git&logoColor=white)
-  ![GITHUB](https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white)
+  <img src="https://img.shields.io/badge/PYTHON-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/POSTGRESQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/MYSQL-005C84?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
+  <img src="https://img.shields.io/badge/GIT-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
 </div>
 
 ---
@@ -53,10 +53,10 @@ Backend Development and Data Engineering
 
 ---
 
-## 🧊 3D Contribution Terrain & Stats
+## 📊 Engineering Metrics & 3D Activity
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/GustavoLProgrammer/GustavoLProgrammer/main/profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D Contributions" />
+  <img src="https://raw.githubusercontent.com/GustavoLProgrammer/GustavoLProgrammer/main/profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D Activity Terrain" />
 </div>
 
 <br/>
@@ -68,10 +68,10 @@ Backend Development and Data Engineering
 
 ---
 
-## 🐍 Contribution Snake
+## ⚡ Contribution Activity Graph
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/GustavoLProgrammer/GustavoLProgrammer/output/github-contribution-grid-snake-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/GustavoLProgrammer/GustavoLProgrammer/output/github-contribution-grid-snake.svg" />
-  <img alt="github contribution grid snake" src="https://raw.githubusercontent.com/GustavoLProgrammer/GustavoLProgrammer/output/github-contribution-grid-snake.svg" />
+  <img alt="Contribution Activity Graph" src="https://raw.githubusercontent.com/GustavoLProgrammer/GustavoLProgrammer/output/github-contribution-grid-snake.svg" />
 </picture>
