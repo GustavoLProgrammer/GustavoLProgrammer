@@ -32,7 +32,7 @@ Backend Development and Data Engineering
 
 ---
 
-## 📊 Metrics & Activity
+## 📊 Metrics & Activities 
 
 <div align="center">
   <img src="https://raw.githubusercontent.com/GustavoLProgrammer/GustavoLProgrammer/main/profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="Contribution Terrain" />
