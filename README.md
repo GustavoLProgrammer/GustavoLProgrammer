@@ -23,8 +23,8 @@ In constant technical evolution, I am open to collaborations, knowledge sharing,
 > *Automatically analyzed and updated daily by an AI pipeline (Python + GitHub Actions) scanning my latest commits and repositories:*
 
 <!-- AI-PULSE-START -->
-**Current Focus:** Building Python back-end logic, relational database schemas, and automated repository workflows.  
-**Recent Highlight:** Active development across `Projeto-...`, `Elora-Talk`, and `Jogo-Pedra-Papel-e-Tesoura`, focusing on clean code and version control discipline.
+**Current Focus:** Engineering Python back-end services, relational database models (MySQL/PostgreSQL), and automated workflows.
+**Recent Highlight:** Active commits and repository improvements across `Projeto-SafePoint` with clean version control practices.
 <!-- AI-PULSE-END -->
 
 ---
